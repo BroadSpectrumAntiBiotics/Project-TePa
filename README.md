@@ -2,7 +2,7 @@
 
 A Python-based Web Scraper designed to extract public information about teachers from Baku public school portals (`bakimektebleri.edu.az`). 
 
-This tool collects educator profiles—including names, taught subjects, roles, and educational backgrounds. And compiles them into a structured JSON dataset for use in directory platforms, research, or contact panels.
+This tool collects educator profiles: including names, taught subjects, roles, and educational backgrounds. And compiles them into a structured JSON dataset for use in directory platforms, research, or contact panels.
 
 ## Features
 
@@ -83,4 +83,3 @@ This project is intended for educational and analytical purposes. Ensure complia
 
 ```
 
-```
