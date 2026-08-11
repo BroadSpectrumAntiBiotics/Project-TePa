@@ -81,5 +81,4 @@ for school in range(1, 51):
 
 This project is intended for educational and analytical purposes. Ensure compliance with the terms of service of the target website and maintain respectful request rates when querying public endpoints.
 
-```
 
