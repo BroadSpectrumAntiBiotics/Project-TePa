@@ -19,10 +19,10 @@ Extracted records are exported directly to `database.json` in the following form
 [
   {
     "school_id": 1,
-    "name": "Nigar Məmmədova",
-    "subject": "Riyaziyyat",
-    "job": "Müəllim",
-    "education": "Azərbaycan Dövlət Pedaqoji Universiteti"
+    "name": "<name>",
+    "subject": "<thought subject>",
+    "job": "<job>",
+    "education": "<university name>"
   }
 ]
 
