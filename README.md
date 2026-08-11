@@ -38,7 +38,7 @@ Extracted records are exported directly to `database.json` in the following form
 
 1. **Clone the repository:**
 ```bash
-git clone [(https://github.com/BroadSpectrumAntiBiotics/Project-TePa).git]
+git clone https://github.com/BroadSpectrumAntiBiotics/Project-TePa.git
 cd project-tepa
 
 ```
@@ -66,7 +66,7 @@ python app.py
 
 ## Configuration Options
 
-To adjust scraping limits or target specific school IDs, modify the ranges inside `main.py`:
+To adjust scraping limits or target specific school IDs, modify the ranges inside `app.py`:
 
 ```python
 # Adjust school ID range (e.g., schools 1 through 50)
@@ -79,6 +79,10 @@ for school in range(1, 51):
 
 ## Disclaimer
 
-This project is intended for educational and analytical purposes. Ensure compliance with the terms of service of the target website and maintain respectful request rates when querying public endpoints.
+**Legal & Ethical Notice:** This tool is developed strictly for educational, statistical, and academic research purposes. 
+
+* **Compliance:** Users are solely responsible for ensuring that their execution of this script complies with local data privacy laws (including Azerbaijan's *Law on Personal Data*), the target website's Terms of Service, and `robots.txt` directives.
+* **Responsible Data Use:** Extracted records contain Personally Identifiable Information (PII). This tool must **not** be used for spamming, commercial solicitation, harassment, or unauthorized directory publishing.
+* **Limitation of Liability:** The developers assume no responsibility or liability for how users choose to utilize the collected dataset, nor for any server disruptions or IP restrictions resulting from script execution.
 
 
