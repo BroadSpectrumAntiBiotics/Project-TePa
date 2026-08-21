@@ -46,7 +46,7 @@ cd project-tepa
 
 2. **Install dependencies:**
 ```bash
-pip install requests beautifulsoup4
+pip install -r requirements.txt
 
 ```
 
